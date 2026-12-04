@@ -1,0 +1,10 @@
+{
+  "name": "oregon-trail-frontier-destiny",
+  "version": "2.0.0",
+  "private": true,
+  "description": "The Oregon Trail: Frontier Destiny - a Mission US style classroom history game with accounts and a teacher dashboard.",
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
